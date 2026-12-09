@@ -1,0 +1,5 @@
+Veritabanı (ProjeVeritabani.accdb) program klasöründe veya onun üst klasörlerinden birinde durmalıdır; böylece anında bulunur.
+Bulunan yol %LocalAppData%\PrintTakip\veritabani-yolu.txt dosyasına kaydedilir, sonraki açılışlarda arama yapılmaz.
+Dosya bu klasörlerde yoksa son çare olarak C diskinin tamamı taranır; bu ilk açılışta uzun sürebilir.
+Veritabanı taşınırsa kayıtlı yol geçersiz olur ve arama otomatik olarak yeniden yapılır.
+Proje .NET 8 (net8.0-windows) hedefler; çalıştırmak için .NET 8 Desktop Runtime ve Microsoft Access Database Engine (ACE OLEDB 12.0, x64) gerekir.
