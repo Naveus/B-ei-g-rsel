@@ -1,0 +1,13 @@
+Kayıt için Windows + G (Xbox Game Bar) kullanılabilir. Program Visual Studio'dan F5 ile başlatılmalı.
+
+1. Visual Studio'da projeyi gösterin, F5 ile çalıştırın.
+2. Açılış ekranı: proje adı ve ad soyad. Başla'ya tıklayın.
+3. Admin olarak giriş yapın.
+4. Kullanıcı Yönetimi: bir yönetici ve bir personel ekleyin (formda özellikle isteniyor).
+5. İşletme ve Malzeme Yönetimi: ekleme, güncelleme, arama ve silme.
+6. Toplama Planlama: personele görev atayın.
+7. Oturumu kapatın, personel olarak girin. Menünün değiştiğini gösterin.
+8. Toplama Kayıtları: malzeme ve miktar girin. Görevlerim: durumu "Tamamlandı" yapın.
+9. Yönetici olarak girin. Toplama kayıtlarını tarihe ve malzemeye göre filtreleyin.
+10. Raporlama: PDF ve Excel oluşturup açın.
+11. Ayarlar: temayı ve rengi değiştirin, programı kapatıp açınca ayarın kaldığını gösterin.

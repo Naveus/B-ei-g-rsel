@@ -1,0 +1,43 @@
+GERİ DÖNÜŞÜM TOPLAMA VE TAKİP SİSTEMİ
+Görsel Programlama Dersi Projesi - Furkan Taşoğlu
+
+KLASÖRLER
+Proje             Tüm kaynak kodu. RecyclingTracker.sln dosyasını Visual Studio ile açın.
+CalisanProgram    Kurulum istemeyen program: GeriDonusumTakip.exe (64 bit Windows 10/11).
+Veritabani        Projenin veritabanı: RecyclingTracker.db (SQLite).
+EkranGoruntuleri  Tüm formların ekran görüntüleri konacak.
+CalismaVideosu    Tanıtım videosu konacak.
+
+VISUAL STUDIO İLE ÇALIŞTIRMA
+1. Visual Studio 2022 (17.8 veya üstü), ".NET masaüstü geliştirme" yüklü olmalı.
+2. RecyclingTracker.sln dosyasını açın. İlk açılışta paketler için internet gerekir.
+3. RecyclingTracker.App projesine sağ tıklayın > Başlangıç Projesi Olarak Ayarla.
+4. F5'e basın.
+
+FORMLARI TASARIM EKRANINDA AÇMA
+1. Önce Derle > Çözümü Derle (Ctrl+Shift+B). Derlemeden açılırsa tasarım ekranı hata verebilir.
+2. Çözüm Gezgini > RecyclingTracker.App > Forms içinden bir forma çift tıklayın (örneğin LoginForm.cs).
+3. BaseForm.cs boş görünür; o ekran değil, bütün formların ortak temel sınıfıdır.
+4. Tabloların sütunları ve kayıtları program çalışınca dolar.
+
+İLK AÇILIŞ
+Hazır kullanıcı veya şifre yoktur. Program ilk açılışta admin hesabını size oluşturtur.
+
+YETKİLER
+Admin     Bütün ekranlar. Yönetici, personel ve admin hesaplarını yönetir.
+Yönetici  Bütün ekranlar. Yalnızca personel hesaplarını yönetir.
+Personel  Kendi görevleri, kendi toplama kayıtları ve ayarlar.
+
+VERİTABANI
+Program, exe ile aynı klasördeki RecyclingTracker.db dosyasını kullanır.
+Visual Studio ile çalışırken bu dosya Proje\RecyclingTracker.App\bin\Debug\net8.0-windows içindedir.
+Tablolar: Users (kullanıcılar), Businesses (işletmeler), MaterialTypes (malzeme türleri),
+CollectionTasks (toplama görevleri), CollectionRecords (toplama kayıtları).
+
+TESLİMDEN ÖNCE
+[ ] Programı Windows'ta açıp bütün ekranları deneyin.
+[ ] Programı kapatıp içi dolu RecyclingTracker.db dosyasını Veritabani klasörüne kopyalayın.
+[ ] EkranGoruntuleri klasörünü doldurun (listesi içinde).
+[ ] CalismaVideosu klasörüne videoyu koyun (akışı içinde).
+[ ] Visual Studio'yu kapatın; Proje içindeki .vs, bin ve obj klasörlerini silin.
+[ ] Bu klasörün tamamını WinRAR ile tek bir .rar dosyası yapın.

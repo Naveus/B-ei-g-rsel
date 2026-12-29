@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>GeriDonusumTakip</AssemblyName>
+    <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
+    <ApplicationDefaultFont>Segoe UI, 10pt</ApplicationDefaultFont>
+    <SatelliteResourceLanguages>tr;en</SatelliteResourceLanguages>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../RecyclingTracker.Core/RecyclingTracker.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="../../Veritabani/RecyclingTracker.db" Link="RecyclingTracker.db" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,16 @@
+Her formun görüntüsünü alın (Alt + Print Screen veya Windows + Shift + S):
+
+01 Açılış ekranı (proje adı ve ad soyad görünmeli)
+02 İlk admin hesabı
+03 Giriş
+04 Ana menü (admin)
+05 Kullanıcı Yönetimi
+06 İşletme Yönetimi
+07 Malzeme Yönetimi
+08 Toplama Planlama
+09 Toplama Kayıtları
+10 Raporlama
+11 Ayarlar
+12 Koyu tema ile ana menü
+13 Personel girişiyle ana menü
+14 Oluşan PDF ve Excel raporu
