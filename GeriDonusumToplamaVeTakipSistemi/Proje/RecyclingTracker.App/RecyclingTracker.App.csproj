@@ -15,4 +15,29 @@
   <ItemGroup>
     <None Include="../../Veritabani/RecyclingTracker.db" Link="RecyclingTracker.db" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
+  <ItemGroup>
+    <Compile Update="Forms\BaseForm.cs" SubType="Form" />
+    <Compile Update="Forms\BusinessesForm.cs" SubType="Form" />
+    <Compile Update="Forms\BusinessesForm.Designer.cs" DependentUpon="BusinessesForm.cs" />
+    <Compile Update="Forms\FirstAdminForm.cs" SubType="Form" />
+    <Compile Update="Forms\FirstAdminForm.Designer.cs" DependentUpon="FirstAdminForm.cs" />
+    <Compile Update="Forms\LoginForm.cs" SubType="Form" />
+    <Compile Update="Forms\LoginForm.Designer.cs" DependentUpon="LoginForm.cs" />
+    <Compile Update="Forms\MainMenuForm.cs" SubType="Form" />
+    <Compile Update="Forms\MainMenuForm.Designer.cs" DependentUpon="MainMenuForm.cs" />
+    <Compile Update="Forms\MaterialsForm.cs" SubType="Form" />
+    <Compile Update="Forms\MaterialsForm.Designer.cs" DependentUpon="MaterialsForm.cs" />
+    <Compile Update="Forms\PlanningForm.cs" SubType="Form" />
+    <Compile Update="Forms\PlanningForm.Designer.cs" DependentUpon="PlanningForm.cs" />
+    <Compile Update="Forms\RecordsForm.cs" SubType="Form" />
+    <Compile Update="Forms\RecordsForm.Designer.cs" DependentUpon="RecordsForm.cs" />
+    <Compile Update="Forms\ReportsForm.cs" SubType="Form" />
+    <Compile Update="Forms\ReportsForm.Designer.cs" DependentUpon="ReportsForm.cs" />
+    <Compile Update="Forms\SettingsForm.cs" SubType="Form" />
+    <Compile Update="Forms\SettingsForm.Designer.cs" DependentUpon="SettingsForm.cs" />
+    <Compile Update="Forms\UsersForm.cs" SubType="Form" />
+    <Compile Update="Forms\UsersForm.Designer.cs" DependentUpon="UsersForm.cs" />
+    <Compile Update="Forms\WelcomeForm.cs" SubType="Form" />
+    <Compile Update="Forms\WelcomeForm.Designer.cs" DependentUpon="WelcomeForm.cs" />
+  </ItemGroup>
 </Project>

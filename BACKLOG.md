@@ -17,6 +17,7 @@
 
 ## Yapılanlar
 
+- **2026-12-29 — Formların Visual Studio'da kod olarak açılması için düzeltme.** `RecyclingTracker.App.csproj` içinde formlara `SubType=Form` ve `DependentUpon` eklendi. Windows'ta doğrulanması bekleniyor.
 - **2026-12-29 — Proje GitHub'a gönderildi.** Repodaki `HukukOfisi-Windows.zip` kaldırıldı (`e8b79f5` commit'inde duruyor), yerine `GeriDonusumToplamaVeTakipSistemi/` kondu. `CalisanProgram` repoda yok.
 - **2026-12-29 — Formlar Visual Studio tasarım ekranı için sağlamlaştırıldı.** `Forms/*.Designer.cs` içindeki metin ve tema adları tam adla yazıldı; `OKUBENI.txt`'ye tasarım ekranını açma adımları eklendi. Tasarım ekranı Windows'ta henüz denenmedi.
 - **2026-12-29 — Geri Dönüşüm Toplama ve Takip Sistemi yazıldı.** `GeriDonusumToplamaVeTakipSistemi/`: 11 form, 5 tablo, PDF ve Excel raporu, 15 test.
